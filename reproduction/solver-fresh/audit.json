@@ -1,0 +1,12 @@
+{
+  "testPositions": 9031,
+  "testMoves": 179665,
+  "skip": 126967,
+  "skipChecks": 0,
+  "alreadyChecked": 17,
+  "castle": 187,
+  "ep": 21,
+  "relocation": 1177,
+  "terminal": 337,
+  "promotion": 15
+}

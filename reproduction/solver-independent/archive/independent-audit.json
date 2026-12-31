@@ -1,0 +1,41 @@
+{
+  "sha256": "d21d10937f2459e461214c36d9780048fa369e4301053e3ea922678a5f26209f",
+  "root": "rnbxkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBXKBNR w KQkq - 0 1",
+  "firstMove": "b1c3",
+  "nodes": 2368,
+  "leaves": 404,
+  "max": 13,
+  "whiteNodes": 1184,
+  "blackNodes": 780,
+  "relocations": 0,
+  "checks": 25,
+  "feasts": 822,
+  "leafDepths": {
+    "7": 6,
+    "9": 320,
+    "11": 47,
+    "13": 31
+  },
+  "allBlackFirstReplies": {
+    "b8c6": 21,
+    "b8a6": 19,
+    "g8h6": 19,
+    "g8f6": 56,
+    "a7a6": 18,
+    "a7a5": 20,
+    "b7b6": 20,
+    "b7b5": 20,
+    "c7c6": 39,
+    "c7c5": 24,
+    "d7d6": 26,
+    "d7d5": 5,
+    "e7e6": 1,
+    "e7e5": 1,
+    "f7f6": 18,
+    "f7f5": 19,
+    "g7g6": 20,
+    "g7g5": 20,
+    "h7h6": 18,
+    "h7h5": 20
+  }
+}

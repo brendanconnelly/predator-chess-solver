@@ -1,0 +1,5 @@
+1: 1434720
+2: 72
+3: 152
+4: 12225640
+total=13660584 enumerated_edges_excluding_W1_terminal=316243840 stalemates=0 draw_forced_only=136 draw_multiple=12225504 draw_with_losing_move=9975748

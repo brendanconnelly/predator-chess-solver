@@ -1,0 +1,65 @@
+[
+  {
+    "label": "start",
+    "status": "win",
+    "plies": 13,
+    "nodes": 0,
+    "uci": "b1c3",
+    "opening": true,
+    "tb": false
+  },
+  {
+    "label": "e4",
+    "status": "draw",
+    "plies": null,
+    "nodes": 0,
+    "uci": "b3b2",
+    "opening": false,
+    "tb": true
+  },
+  {
+    "label": "02",
+    "status": "loss",
+    "plies": 8,
+    "nodes": 2808,
+    "uci": "d1h5",
+    "opening": false,
+    "tb": false
+  },
+  {
+    "label": "07",
+    "status": "loss",
+    "plies": 8,
+    "nodes": 3311,
+    "uci": "d5b3",
+    "opening": false,
+    "tb": false
+  },
+  {
+    "label": "10",
+    "status": "win",
+    "plies": 7,
+    "nodes": 6734,
+    "uci": "b5b6",
+    "opening": false,
+    "tb": false
+  },
+  {
+    "label": "feast",
+    "status": "win",
+    "plies": 1,
+    "nodes": 1,
+    "uci": "d2d4",
+    "opening": false,
+    "tb": false
+  },
+  {
+    "label": "check-catch",
+    "status": "win",
+    "plies": 1,
+    "nodes": 1,
+    "uci": "e1d2",
+    "opening": false,
+    "tb": false
+  }
+]

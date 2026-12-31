@@ -1,0 +1,114 @@
+[
+ {
+  "id": "02",
+  "visited": 25,
+  "or": 12,
+  "and": 7,
+  "terminal": 6
+ },
+ {
+  "id": "03",
+  "visited": 3,
+  "or": 1,
+  "and": 1,
+  "terminal": 1
+ },
+ {
+  "id": "04",
+  "visited": 6,
+  "or": 3,
+  "and": 2,
+  "terminal": 1
+ },
+ {
+  "id": "05",
+  "visited": 4,
+  "or": 2,
+  "and": 1,
+  "terminal": 1
+ },
+ {
+  "id": "07",
+  "visited": 39,
+  "or": 19,
+  "and": 12,
+  "terminal": 8
+ },
+ {
+  "id": "09",
+  "visited": 15,
+  "or": 7,
+  "and": 5,
+  "terminal": 3
+ },
+ {
+  "id": "10",
+  "visited": 8,
+  "or": 4,
+  "and": 3,
+  "terminal": 1
+ },
+ {
+  "id": "12",
+  "visited": 7,
+  "or": 3,
+  "and": 2,
+  "terminal": 2
+ },
+ {
+  "id": "13",
+  "visited": 4,
+  "or": 2,
+  "and": 1,
+  "terminal": 1
+ },
+ {
+  "id": "14",
+  "visited": 10,
+  "or": 5,
+  "and": 3,
+  "terminal": 2
+ },
+ {
+  "id": "16",
+  "visited": 7,
+  "or": 3,
+  "and": 2,
+  "terminal": 2
+ },
+ {
+  "id": "17",
+  "visited": 5,
+  "or": 2,
+  "and": 2,
+  "terminal": 1
+ },
+ {
+  "id": "18",
+  "visited": 6,
+  "or": 3,
+  "and": 2,
+  "terminal": 1
+ },
+ {
+  "id": "22",
+  "visited": 7,
+  "or": 3,
+  "and": 2,
+  "terminal": 2
+ },
+ {
+  "id": "23",
+  "visited": 25,
+  "or": 12,
+  "and": 6,
+  "terminal": 7
+ },
+ {
+  "id": "24",
+  "visited": 5,
+  "or": 2,
+  "and": 1,
+  "terminal": 2
+ }
+]

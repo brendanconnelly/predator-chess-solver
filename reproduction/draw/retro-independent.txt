@@ -1,0 +1,1 @@
+win1=1434720 loss2=72 win3=152 draw=12225640 valid=13660584 draw_edges=316239952 stalemate=0 reachable_sample_class=4

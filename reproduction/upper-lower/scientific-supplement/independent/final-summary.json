@@ -1,0 +1,489 @@
+{
+  "independentRulesSHA": "5cc1d048c211ecb691c338e190e3a2ddccac27b7af1bf7b4bc433825bc56b430",
+  "validatorSHA": "0116821eec94175f298d7e1b194079e733089d0b2367fcc86e608e538636d10f",
+  "manifestSHA": "a67f48bcf0e751779f92d7e06adac816e38afaa62714d69a474c4e46e34d6974",
+  "status": "all-20-passed",
+  "completed": 20,
+  "expected": 20,
+  "missing": [],
+  "N": 20919406,
+  "expandedWhite": 1087475,
+  "expandedBlack": 1446496,
+  "horizon": 17625412,
+  "horizonChecks": 107087,
+  "earlyBlackCatch": 5116,
+  "rel": 3048,
+  "ties": 3046,
+  "maxTie": 8,
+  "additionalAdmissibleLandings": 12238,
+  "forcedCatches": 5116,
+  "sumWorkerSeconds": 1590.353,
+  "rows": [
+    {
+      "white": "a2a3",
+      "black": "g8f6",
+      "proofFile": "robust-a2a3-g8f6.json",
+      "sha256": "c714828763cd582c2efc5436e14ab1c762a6afa8acc6dabc286cac7406d4896d",
+      "N": 849289,
+      "expandedWhite": 44342,
+      "expandedBlack": 58259,
+      "horizon": 715838,
+      "horizonChecks": 3980,
+      "earlyBlack": {
+        "catch": 182
+      },
+      "rel": 36,
+      "ties": 36,
+      "maxTie": 7,
+      "additionalAdmissibleLandings": 180,
+      "byMoverRemaining": {
+        "w:1": 36
+      },
+      "forcedCatches": 182,
+      "seconds": 59.749
+    },
+    {
+      "white": "a2a4",
+      "black": "g8f6",
+      "proofFile": "robust-a2a4-g8f6.json",
+      "sha256": "8b3c5a001b8fbd464cce35ec5aa5d359b134ad87c28b2bce0054199192e8af46",
+      "N": 1278589,
+      "expandedWhite": 60620,
+      "expandedBlack": 80635,
+      "horizon": 1090687,
+      "horizonChecks": 5049,
+      "earlyBlack": {
+        "catch": 179
+      },
+      "rel": 73,
+      "ties": 72,
+      "maxTie": 7,
+      "additionalAdmissibleLandings": 318,
+      "byMoverRemaining": {
+        "w:1": 73
+      },
+      "forcedCatches": 179,
+      "seconds": 83.356
+    },
+    {
+      "white": "b2b3",
+      "black": "g8f6",
+      "proofFile": "robust-b2b3-g8f6.json",
+      "sha256": "c4f199e7ab7fe999383386e03dbbc8b5eaf0497cc523142c19e046147ea7409b",
+      "N": 1278063,
+      "expandedWhite": 63395,
+      "expandedBlack": 83866,
+      "horizon": 1084515,
+      "horizonChecks": 5012,
+      "earlyBlack": {
+        "catch": 179
+      },
+      "rel": 109,
+      "ties": 109,
+      "maxTie": 8,
+      "additionalAdmissibleLandings": 504,
+      "byMoverRemaining": {
+        "w:1": 109
+      },
+      "forcedCatches": 179,
+      "seconds": 87.026
+    },
+    {
+      "white": "b2b4",
+      "black": "g8f6",
+      "proofFile": "robust-b2b4-g8f6.json",
+      "sha256": "297f5c6fa4043c0bf4ea8ae1451a5c2031a454596b4861254431e6bec537abdf",
+      "N": 653042,
+      "expandedWhite": 37007,
+      "expandedBlack": 47060,
+      "horizon": 549383,
+      "horizonChecks": 1985,
+      "earlyBlack": {
+        "catch": 170
+      },
+      "rel": 18,
+      "ties": 18,
+      "maxTie": 7,
+      "additionalAdmissibleLandings": 70,
+      "byMoverRemaining": {
+        "w:1": 18
+      },
+      "forcedCatches": 170,
+      "seconds": 45.261
+    },
+    {
+      "white": "c2c3",
+      "black": "g8f6",
+      "proofFile": "robust-c2c3-g8f6.json",
+      "sha256": "5d4df4e0a5c56ea7c875cc482e0e8b55c7167aac4e57b3d0ba42690d8e021282",
+      "N": 836663,
+      "expandedWhite": 46360,
+      "expandedBlack": 62064,
+      "horizon": 698828,
+      "horizonChecks": 3055,
+      "earlyBlack": {
+        "catch": 353
+      },
+      "rel": 111,
+      "ties": 111,
+      "maxTie": 8,
+      "additionalAdmissibleLandings": 599,
+      "byMoverRemaining": {
+        "w:1": 111
+      },
+      "forcedCatches": 353,
+      "seconds": 60.988
+    },
+    {
+      "white": "c2c4",
+      "black": "g8f6",
+      "proofFile": "robust-c2c4-g8f6.json",
+      "sha256": "7e59bc8f6702bd19252e0bd8b46c298055a5d9563337466dae4106a80b2b249a",
+      "N": 815823,
+      "expandedWhite": 48434,
+      "expandedBlack": 67118,
+      "horizon": 666593,
+      "horizonChecks": 2195,
+      "earlyBlack": {
+        "catch": 305
+      },
+      "rel": 25,
+      "ties": 25,
+      "maxTie": 8,
+      "additionalAdmissibleLandings": 123,
+      "byMoverRemaining": {
+        "w:1": 25
+      },
+      "forcedCatches": 305,
+      "seconds": 64.581
+    },
+    {
+      "white": "d2d3",
+      "black": "g8f6",
+      "proofFile": "robust-d2d3-g8f6.json",
+      "sha256": "23fc51f33313614c8b8abd0758a7f6d3f393b9a19d7033d5c8b40fd0d6a2cd24",
+      "N": 987239,
+      "expandedWhite": 63789,
+      "expandedBlack": 84538,
+      "horizon": 798322,
+      "horizonChecks": 1003,
+      "earlyBlack": {
+        "catch": 149
+      },
+      "rel": 247,
+      "ties": 247,
+      "maxTie": 8,
+      "additionalAdmissibleLandings": 1013,
+      "byMoverRemaining": {
+        "w:1": 240,
+        "w:3": 7
+      },
+      "forcedCatches": 149,
+      "seconds": 83.442
+    },
+    {
+      "white": "d2d4",
+      "black": "g8f6",
+      "proofFile": "robust-d2d4-g8f6.json",
+      "sha256": "b6e2f4f141b9ff243888dbbf2d87cf42cfe37f1b7d8f63dedc0ecc1baaefd2e1",
+      "N": 744629,
+      "expandedWhite": 38813,
+      "expandedBlack": 46173,
+      "horizon": 644254,
+      "horizonChecks": 1941,
+      "earlyBlack": {
+        "catch": 404
+      },
+      "rel": 202,
+      "ties": 202,
+      "maxTie": 8,
+      "additionalAdmissibleLandings": 802,
+      "byMoverRemaining": {
+        "w:1": 196,
+        "w:3": 6
+      },
+      "forcedCatches": 404,
+      "seconds": 46.356
+    },
+    {
+      "white": "e2e3",
+      "black": "g8f6",
+      "proofFile": "robust-e2e3-g8f6.json",
+      "sha256": "878c211c46c961ffb66d6791b3571e63b81265c98aa256bfc123e46de4cd03f9",
+      "N": 1717853,
+      "expandedWhite": 84686,
+      "expandedBlack": 123471,
+      "horizon": 1430276,
+      "horizonChecks": 7684,
+      "earlyBlack": {
+        "catch": 639
+      },
+      "rel": 203,
+      "ties": 203,
+      "maxTie": 8,
+      "additionalAdmissibleLandings": 905,
+      "byMoverRemaining": {
+        "w:1": 203
+      },
+      "forcedCatches": 639,
+      "seconds": 137.012
+    },
+    {
+      "white": "e2e4",
+      "black": "g8f6",
+      "proofFile": "robust-e2e4-g8f6.json",
+      "sha256": "f669d0e7ae437c0900c1865f0a3441d1474d7d27c2cb5475567c8bf7d3779c89",
+      "N": 1775124,
+      "expandedWhite": 84527,
+      "expandedBlack": 108234,
+      "horizon": 1533495,
+      "horizonChecks": 10463,
+      "earlyBlack": {
+        "catch": 873
+      },
+      "rel": 26,
+      "ties": 26,
+      "maxTie": 8,
+      "additionalAdmissibleLandings": 129,
+      "byMoverRemaining": {
+        "w:1": 26
+      },
+      "forcedCatches": 873,
+      "seconds": 117.948
+    },
+    {
+      "white": "f2f3",
+      "black": "g8f6",
+      "proofFile": "robust-f2f3-g8f6.json",
+      "sha256": "ea59743105d103188dcc9afd3c8d7dee63f9dcfd057668c0ec50dc6cca158bc2",
+      "N": 377922,
+      "expandedWhite": 26342,
+      "expandedBlack": 35593,
+      "horizon": 298490,
+      "horizonChecks": 726,
+      "earlyBlack": {
+        "catch": 77
+      },
+      "rel": 19,
+      "ties": 19,
+      "maxTie": 8,
+      "additionalAdmissibleLandings": 86,
+      "byMoverRemaining": {
+        "w:1": 19
+      },
+      "forcedCatches": 77,
+      "seconds": 38.146
+    },
+    {
+      "white": "f2f4",
+      "black": "g8f6",
+      "proofFile": "robust-f2f4-g8f6.json",
+      "sha256": "5e6d7d25bd618e146aab59269088c733b5190522cfddc887b8948740f7d95f6c",
+      "N": 792720,
+      "expandedWhite": 41820,
+      "expandedBlack": 59003,
+      "horizon": 653091,
+      "horizonChecks": 3173,
+      "earlyBlack": {
+        "catch": 165
+      },
+      "rel": 85,
+      "ties": 85,
+      "maxTie": 7,
+      "additionalAdmissibleLandings": 440,
+      "byMoverRemaining": {
+        "w:1": 85
+      },
+      "forcedCatches": 165,
+      "seconds": 67.026
+    },
+    {
+      "white": "g2g3",
+      "black": "g8f6",
+      "proofFile": "robust-g2g3-g8f6.json",
+      "sha256": "325e1f99386a81cc0741740c5dee0f33aeee0f5d920141ee9f9c2ae936eb5d93",
+      "N": 1186741,
+      "expandedWhite": 61204,
+      "expandedBlack": 82049,
+      "horizon": 1000002,
+      "horizonChecks": 6285,
+      "earlyBlack": {
+        "catch": 204
+      },
+      "rel": 157,
+      "ties": 157,
+      "maxTie": 8,
+      "additionalAdmissibleLandings": 543,
+      "byMoverRemaining": {
+        "w:1": 157
+      },
+      "forcedCatches": 204,
+      "seconds": 100.651
+    },
+    {
+      "white": "g2g4",
+      "black": "g8f6",
+      "proofFile": "robust-g2g4-g8f6.json",
+      "sha256": "8ca052570e6bf75e838146b32d1a1a42f983cbe4d70a993ca744bf13ae8fb6fc",
+      "N": 1162812,
+      "expandedWhite": 56531,
+      "expandedBlack": 69117,
+      "horizon": 1009884,
+      "horizonChecks": 8101,
+      "earlyBlack": {
+        "catch": 149
+      },
+      "rel": 40,
+      "ties": 40,
+      "maxTie": 8,
+      "additionalAdmissibleLandings": 185,
+      "byMoverRemaining": {
+        "w:1": 40
+      },
+      "forcedCatches": 149,
+      "seconds": 79.626
+    },
+    {
+      "white": "h2h3",
+      "black": "g8f6",
+      "proofFile": "robust-h2h3-g8f6.json",
+      "sha256": "8f03eb4d4751a76de398688e9430dd2dd2bab2136723cb8a7fed9696f00dffab",
+      "N": 829859,
+      "expandedWhite": 43780,
+      "expandedBlack": 57746,
+      "horizon": 698070,
+      "horizonChecks": 3315,
+      "earlyBlack": {
+        "catch": 186
+      },
+      "rel": 82,
+      "ties": 82,
+      "maxTie": 8,
+      "additionalAdmissibleLandings": 334,
+      "byMoverRemaining": {
+        "w:1": 82
+      },
+      "forcedCatches": 186,
+      "seconds": 70.112
+    },
+    {
+      "white": "h2h4",
+      "black": "g8f6",
+      "proofFile": "robust-h2h4-g8f6.json",
+      "sha256": "30c9dc163d9f61d5824296a8e921636a2b867838c8b228188ab28befcf3c312e",
+      "N": 1196830,
+      "expandedWhite": 59822,
+      "expandedBlack": 79895,
+      "horizon": 1007981,
+      "horizonChecks": 4901,
+      "earlyBlack": {
+        "catch": 202
+      },
+      "rel": 36,
+      "ties": 35,
+      "maxTie": 7,
+      "additionalAdmissibleLandings": 174,
+      "byMoverRemaining": {
+        "w:1": 36
+      },
+      "forcedCatches": 202,
+      "seconds": 93.895
+    },
+    {
+      "white": "b1c3",
+      "black": "g8f6",
+      "proofFile": "robust-nine.json",
+      "sha256": "cf784ca56efff55d4f6ad2c6f0c0c79862de884e5df2e942b009d2b196d62e5b",
+      "N": 1418300,
+      "expandedWhite": 71564,
+      "expandedBlack": 96005,
+      "horizon": 1198408,
+      "horizonChecks": 16124,
+      "earlyBlack": {
+        "catch": 206
+      },
+      "rel": 539,
+      "ties": 539,
+      "maxTie": 8,
+      "additionalAdmissibleLandings": 1619,
+      "byMoverRemaining": {
+        "w:1": 537,
+        "w:3": 2
+      },
+      "forcedCatches": 206,
+      "seconds": 115.739
+    },
+    {
+      "white": "b1a3",
+      "black": "g8f6",
+      "proofFile": "robust-b1a3-g8f6.json",
+      "sha256": "94b4fbd14ab36e8fd3cafddb206855c5671a03416aa0316a984e90ee544a1168",
+      "N": 1072940,
+      "expandedWhite": 55521,
+      "expandedBlack": 74058,
+      "horizon": 905137,
+      "horizonChecks": 11625,
+      "earlyBlack": {
+        "catch": 196
+      },
+      "rel": 498,
+      "ties": 498,
+      "maxTie": 8,
+      "additionalAdmissibleLandings": 1426,
+      "byMoverRemaining": {
+        "w:1": 496,
+        "w:3": 2
+      },
+      "forcedCatches": 196,
+      "seconds": 88.582
+    },
+    {
+      "white": "g1h3",
+      "black": "g8f6",
+      "proofFile": "robust-g1h3-g8f6.json",
+      "sha256": "ee276d1de78bbb0c6bad0d6d97445940ab5c18e9acb302854183941a49a43748",
+      "N": 1051764,
+      "expandedWhite": 52516,
+      "expandedBlack": 69787,
+      "horizon": 889965,
+      "horizonChecks": 5717,
+      "earlyBlack": {
+        "catch": 203
+      },
+      "rel": 219,
+      "ties": 219,
+      "maxTie": 7,
+      "additionalAdmissibleLandings": 1107,
+      "byMoverRemaining": {
+        "w:1": 215,
+        "w:3": 4
+      },
+      "forcedCatches": 203,
+      "seconds": 80.672
+    },
+    {
+      "white": "g1f3",
+      "black": "b8c6",
+      "proofFile": "robust-g1f3-b8c6.json",
+      "sha256": "f259b7069c35ae74f2089a6cb91d67d67d1a27c80229f92d63ee6e45d7e59c03",
+      "N": 893204,
+      "expandedWhite": 46402,
+      "expandedBlack": 61825,
+      "horizon": 752193,
+      "horizonChecks": 4753,
+      "earlyBlack": {
+        "catch": 95
+      },
+      "rel": 323,
+      "ties": 323,
+      "maxTie": 8,
+      "additionalAdmissibleLandings": 1681,
+      "byMoverRemaining": {
+        "w:1": 319,
+        "w:3": 4
+      },
+      "forcedCatches": 95,
+      "seconds": 70.185
+    }
+  ]
+}

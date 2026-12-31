@@ -1,0 +1,86 @@
+[
+  {
+    "file": "g3-fast-13-e7e6.json",
+    "reply": "e7e6",
+    "move": "h2h4",
+    "nodes": 22,
+    "leaves": 5,
+    "max": 13,
+    "rawBlackStrikesMasked": 0,
+    "relocations": 0,
+    "whitePromotion": 0,
+    "blackPromotion": 0
+  },
+  {
+    "file": "g3-fast-15-d7d5.json",
+    "reply": "d7d5",
+    "move": "b1c3",
+    "nodes": 748,
+    "leaves": 142,
+    "max": 15,
+    "rawBlackStrikesMasked": 0,
+    "relocations": 0,
+    "whitePromotion": 0,
+    "blackPromotion": 0
+  },
+  {
+    "file": "g3-fast-15-g8h6.json",
+    "reply": "g8h6",
+    "move": "b1c3",
+    "nodes": 3654,
+    "leaves": 714,
+    "max": 15,
+    "rawBlackStrikesMasked": 5,
+    "relocations": 0,
+    "whitePromotion": 0,
+    "blackPromotion": 0
+  },
+  {
+    "file": "g3-fast-15-f7f5.json",
+    "reply": "f7f5",
+    "move": "b1c3",
+    "nodes": 4050,
+    "leaves": 813,
+    "max": 15,
+    "rawBlackStrikesMasked": 0,
+    "relocations": 0,
+    "whitePromotion": 0,
+    "blackPromotion": 0
+  },
+  {
+    "file": "g3-bh3-17-c7c5.json",
+    "reply": "c7c5",
+    "move": "f1h3",
+    "nodes": 34810,
+    "leaves": 7058,
+    "max": 17,
+    "rawBlackStrikesMasked": 32,
+    "relocations": 0,
+    "whitePromotion": 0,
+    "blackPromotion": 0
+  },
+  {
+    "file": "g3-bh3-17-g8h6.json",
+    "reply": "g8h6",
+    "move": "f1h3",
+    "nodes": 32682,
+    "leaves": 6354,
+    "max": 17,
+    "rawBlackStrikesMasked": 201,
+    "relocations": 0,
+    "whitePromotion": 0,
+    "blackPromotion": 0
+  },
+  {
+    "file": "g3-bh3-17-d7d5.json",
+    "reply": "d7d5",
+    "move": "f1h3",
+    "nodes": 24394,
+    "leaves": 4845,
+    "max": 17,
+    "rawBlackStrikesMasked": 1,
+    "relocations": 0,
+    "whitePromotion": 0,
+    "blackPromotion": 0
+  }
+]

@@ -1,0 +1,7 @@
+'use strict';const assert=require('assert/strict'),fs=require('fs'),R=require('../audit-rules.cjs'),{createHash}=require('crypto'),raw=fs.readFileSync(process.argv[2]),a=JSON.parse(raw);
+let root=R.parse(require('../solved-start-data.json').fen),n=0,leaves=0,max=0,hunts=0,checks=0,rawBlackStrike=0,depths={};for(const m of a.seq){assert(R.legal(root).includes(m));const v=R.make(root,m);assert(!v.relocation);root=v;}assert.equal(R.fen(root),a.fen);
+function w(s,p,i){n++;if(!p.length){assert.deepEqual(R.outcome(s),{winner:'w',reason:'catch'});leaves++;max=Math.max(i,max);depths[i]=(depths[i]||0)+1;return;}if(R.checked(s,s.turn))checks++;assert(!s.terminal);const m=R.legal(s).sort(),q=p.map(x=>x[0]).sort();assert.equal(new Set(q).size,q.length);if(s.turn==='b'){assert.deepEqual(q,m);const strikes=R.pseudo(s).filter(x=>s.b[x.slice(2,4)]==='X'&&s.b[x.slice(0,2)]!=='k');rawBlackStrike+=strikes.length; // Require no raw Black strike at all, unless compulsory hunt/catch rules make every strike unambiguously forbidden.
+ if(strikes.length)assert(m.every(x=>s.b[x.slice(0,2)]==='x'&&s.b[x.slice(2,4)]||s.b[x.slice(0,2)]==='k'&&s.b[x.slice(2,4)]==='X'));
+}else{assert.equal(q.length,1);assert(m.includes(q[0]));}
+for(const [u,c] of p){const t=R.make(s,u);assert(!t.relocation);if(t.feast.w!==s.feast.w||t.feast.b!==s.feast.b)hunts++;w(t,c,i+1);}}
+w(root,a.plan,a.seq.length);console.log(JSON.stringify({sha256:createHash('sha256').update(raw).digest('hex'),seq:a.seq,max,n,leaves,depths,hunts,checks,rawBlackStrike},null,2));

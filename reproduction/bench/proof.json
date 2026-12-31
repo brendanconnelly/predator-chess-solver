@@ -1,0 +1,1094 @@
+[
+ {
+  "id": "01",
+  "a": {
+   "status": "unknown",
+   "plies": null,
+   "pv": [],
+   "depth": 4,
+   "nodes": 12000,
+   "elapsedMs": 407.8,
+   "timedOut": true,
+   "attemptedDepth": 5
+  },
+  "b": {
+   "status": "unknown",
+   "plies": null,
+   "pv": [],
+   "depth": 6,
+   "nodes": 12000,
+   "elapsedMs": 539.6,
+   "timedOut": false,
+   "nodeLimited": true,
+   "attemptedDepth": 7
+  }
+ },
+ {
+  "id": "02",
+  "a": {
+   "status": "unknown",
+   "plies": null,
+   "pv": [],
+   "depth": 6,
+   "nodes": 12000,
+   "elapsedMs": 166.2,
+   "timedOut": true,
+   "attemptedDepth": 7
+  },
+  "b": {
+   "status": "loss",
+   "plies": 8,
+   "pv": [
+    {
+     "from": 59,
+     "to": 31
+    },
+    {
+     "from": 22,
+     "to": 31
+    },
+    {
+     "from": 22,
+     "to": 31
+    },
+    {
+     "from": 21,
+     "to": 29
+    },
+    {
+     "from": 31,
+     "to": 29
+    },
+    {
+     "from": 14,
+     "to": 5
+    },
+    {
+     "from": 29,
+     "to": 5
+    },
+    {
+     "from": 4,
+     "to": 5
+    }
+   ],
+   "depth": 8,
+   "nodes": 2808,
+   "elapsedMs": 57.9,
+   "reason": "catch"
+  }
+ },
+ {
+  "id": "03",
+  "a": {
+   "status": "loss",
+   "plies": 2,
+   "pv": [
+    {
+     "from": 3,
+     "to": 51
+    },
+    {
+     "from": 60,
+     "to": 51
+    }
+   ],
+   "depth": 2,
+   "nodes": 10,
+   "elapsedMs": 0.2,
+   "reason": "catch"
+  },
+  "b": {
+   "status": "loss",
+   "plies": 2,
+   "pv": [
+    {
+     "from": 3,
+     "to": 51
+    },
+    {
+     "from": 60,
+     "to": 51
+    }
+   ],
+   "depth": 2,
+   "nodes": 3,
+   "elapsedMs": 0,
+   "reason": "catch"
+  }
+ },
+ {
+  "id": "04",
+  "a": {
+   "status": "win",
+   "plies": 5,
+   "pv": [
+    {
+     "from": 47,
+     "to": 39
+    },
+    {
+     "from": 3,
+     "to": 39
+    },
+    {
+     "from": 36,
+     "to": 28
+    },
+    {
+     "from": 39,
+     "to": 53
+    },
+    {
+     "from": 60,
+     "to": 53
+    }
+   ],
+   "depth": 5,
+   "nodes": 7101,
+   "elapsedMs": 168.2,
+   "reason": "catch"
+  },
+  "b": {
+   "status": "win",
+   "plies": 5,
+   "pv": [
+    {
+     "from": 47,
+     "to": 39
+    },
+    {
+     "from": 3,
+     "to": 39
+    },
+    {
+     "from": 36,
+     "to": 28
+    },
+    {
+     "from": 39,
+     "to": 53
+    },
+    {
+     "from": 60,
+     "to": 53
+    }
+   ],
+   "depth": 5,
+   "nodes": 542,
+   "elapsedMs": 12.9,
+   "reason": "catch"
+  }
+ },
+ {
+  "id": "05",
+  "a": {
+   "status": "win",
+   "plies": 3,
+   "pv": [
+    {
+     "from": 60,
+     "to": 53
+    },
+    {
+     "from": 54,
+     "to": 45
+    },
+    {
+     "from": 53,
+     "to": 45
+    }
+   ],
+   "depth": 3,
+   "nodes": 162,
+   "elapsedMs": 1.3,
+   "reason": "catch"
+  },
+  "b": {
+   "status": "win",
+   "plies": 3,
+   "pv": [
+    {
+     "from": 60,
+     "to": 53
+    },
+    {
+     "from": 54,
+     "to": 45
+    },
+    {
+     "from": 53,
+     "to": 45
+    }
+   ],
+   "depth": 3,
+   "nodes": 10,
+   "elapsedMs": 0.3,
+   "reason": "catch"
+  }
+ },
+ {
+  "id": "06",
+  "a": {
+   "status": "unknown",
+   "plies": null,
+   "pv": [],
+   "depth": 4,
+   "nodes": 12000,
+   "elapsedMs": 164.2,
+   "timedOut": true,
+   "attemptedDepth": 5
+  },
+  "b": {
+   "status": "unknown",
+   "plies": null,
+   "pv": [],
+   "depth": 6,
+   "nodes": 12000,
+   "elapsedMs": 317.6,
+   "timedOut": false,
+   "nodeLimited": true,
+   "attemptedDepth": 7
+  }
+ },
+ {
+  "id": "07",
+  "a": {
+   "status": "unknown",
+   "plies": null,
+   "pv": [],
+   "depth": 5,
+   "nodes": 12000,
+   "elapsedMs": 98.5,
+   "timedOut": true,
+   "attemptedDepth": 6
+  },
+  "b": {
+   "status": "loss",
+   "plies": 8,
+   "pv": [
+    {
+     "from": 27,
+     "to": 41
+    },
+    {
+     "from": 36,
+     "to": 29
+    },
+    {
+     "from": 41,
+     "to": 49
+    },
+    {
+     "from": 29,
+     "to": 22
+    },
+    {
+     "from": 49,
+     "to": 57
+    },
+    {
+     "from": 60,
+     "to": 59
+    },
+    {
+     "from": 57,
+     "to": 58
+    },
+    {
+     "from": 59,
+     "to": 58
+    }
+   ],
+   "depth": 8,
+   "nodes": 3311,
+   "elapsedMs": 71.2,
+   "reason": "catch"
+  }
+ },
+ {
+  "id": "08",
+  "a": {
+   "status": "unknown",
+   "plies": null,
+   "pv": [],
+   "depth": 5,
+   "nodes": 12000,
+   "elapsedMs": 358.5,
+   "timedOut": true,
+   "attemptedDepth": 6
+  },
+  "b": {
+   "status": "unknown",
+   "plies": null,
+   "pv": [],
+   "depth": 6,
+   "nodes": 12000,
+   "elapsedMs": 272.6,
+   "timedOut": false,
+   "nodeLimited": true,
+   "attemptedDepth": 7
+  }
+ },
+ {
+  "id": "09",
+  "a": {
+   "status": "loss",
+   "plies": 6,
+   "pv": [
+    {
+     "from": 54,
+     "to": 30
+    },
+    {
+     "from": 23,
+     "to": 15
+    },
+    {
+     "from": 30,
+     "to": 62
+    },
+    {
+     "from": 51,
+     "to": 43
+    },
+    {
+     "from": 62,
+     "to": 35
+    },
+    {
+     "from": 43,
+     "to": 35
+    }
+   ],
+   "depth": 6,
+   "nodes": 8549,
+   "elapsedMs": 71.8,
+   "reason": "catch"
+  },
+  "b": {
+   "status": "loss",
+   "plies": 6,
+   "pv": [
+    {
+     "from": 54,
+     "to": 30
+    },
+    {
+     "from": 23,
+     "to": 15
+    },
+    {
+     "from": 30,
+     "to": 62
+    },
+    {
+     "from": 51,
+     "to": 43
+    },
+    {
+     "from": 62,
+     "to": 35
+    },
+    {
+     "from": 43,
+     "to": 35
+    }
+   ],
+   "depth": 6,
+   "nodes": 343,
+   "elapsedMs": 6.1,
+   "reason": "catch"
+  }
+ },
+ {
+  "id": "10",
+  "a": {
+   "status": "unknown",
+   "plies": null,
+   "pv": [],
+   "depth": 5,
+   "nodes": 12000,
+   "elapsedMs": 242.5,
+   "timedOut": true,
+   "attemptedDepth": 6
+  },
+  "b": {
+   "status": "win",
+   "plies": 7,
+   "pv": [
+    {
+     "from": 25,
+     "to": 17
+    },
+    {
+     "from": 3,
+     "to": 17
+    },
+    {
+     "from": 40,
+     "to": 25
+    },
+    {
+     "from": 17,
+     "to": 25
+    },
+    {
+     "from": 60,
+     "to": 51
+    },
+    {
+     "from": 25,
+     "to": 43
+    },
+    {
+     "from": 51,
+     "to": 43
+    }
+   ],
+   "depth": 7,
+   "nodes": 6734,
+   "elapsedMs": 114.2,
+   "reason": "catch"
+  }
+ },
+ {
+  "id": "11",
+  "a": {
+   "status": "unknown",
+   "plies": null,
+   "pv": [],
+   "depth": 5,
+   "nodes": 12000,
+   "elapsedMs": 575.4,
+   "timedOut": true,
+   "attemptedDepth": 6
+  },
+  "b": {
+   "status": "unknown",
+   "plies": null,
+   "pv": [],
+   "depth": 7,
+   "nodes": 12000,
+   "elapsedMs": 151.1,
+   "timedOut": false,
+   "nodeLimited": true,
+   "attemptedDepth": 8
+  }
+ },
+ {
+  "id": "12",
+  "a": {
+   "status": "loss",
+   "plies": 4,
+   "pv": [
+    {
+     "from": 8,
+     "to": 10
+    },
+    {
+     "from": 4,
+     "to": 11
+    },
+    {
+     "from": 10,
+     "to": 2
+    },
+    {
+     "from": 11,
+     "to": 2
+    }
+   ],
+   "depth": 4,
+   "nodes": 153,
+   "elapsedMs": 6.3,
+   "reason": "catch"
+  },
+  "b": {
+   "status": "loss",
+   "plies": 4,
+   "pv": [
+    {
+     "from": 8,
+     "to": 10
+    },
+    {
+     "from": 4,
+     "to": 11
+    },
+    {
+     "from": 10,
+     "to": 2
+    },
+    {
+     "from": 11,
+     "to": 2
+    }
+   ],
+   "depth": 4,
+   "nodes": 13,
+   "elapsedMs": 0.6,
+   "reason": "catch"
+  }
+ },
+ {
+  "id": "13",
+  "a": {
+   "status": "win",
+   "plies": 3,
+   "pv": [
+    {
+     "from": 2,
+     "to": 16
+    },
+    {
+     "from": 48,
+     "to": 52
+    },
+    {
+     "from": 60,
+     "to": 52
+    }
+   ],
+   "depth": 3,
+   "nodes": 17,
+   "elapsedMs": 0.4,
+   "reason": "catch"
+  },
+  "b": {
+   "status": "win",
+   "plies": 3,
+   "pv": [
+    {
+     "from": 2,
+     "to": 16
+    },
+    {
+     "from": 48,
+     "to": 52
+    },
+    {
+     "from": 60,
+     "to": 52
+    }
+   ],
+   "depth": 3,
+   "nodes": 6,
+   "elapsedMs": 0.1,
+   "reason": "catch"
+  }
+ },
+ {
+  "id": "14",
+  "a": {
+   "status": "win",
+   "plies": 5,
+   "pv": [
+    {
+     "from": 36,
+     "to": 27
+    },
+    {
+     "from": 11,
+     "to": 27
+    },
+    {
+     "from": 61,
+     "to": 52
+    },
+    {
+     "from": 27,
+     "to": 43
+    },
+    {
+     "from": 52,
+     "to": 43
+    }
+   ],
+   "depth": 5,
+   "nodes": 2376,
+   "elapsedMs": 30.5,
+   "reason": "catch"
+  },
+  "b": {
+   "status": "win",
+   "plies": 5,
+   "pv": [
+    {
+     "from": 36,
+     "to": 27
+    },
+    {
+     "from": 11,
+     "to": 27
+    },
+    {
+     "from": 61,
+     "to": 52
+    },
+    {
+     "from": 27,
+     "to": 43
+    },
+    {
+     "from": 52,
+     "to": 43
+    }
+   ],
+   "depth": 5,
+   "nodes": 82,
+   "elapsedMs": 4.3,
+   "reason": "catch"
+  }
+ },
+ {
+  "id": "15",
+  "a": {
+   "status": "unknown",
+   "plies": null,
+   "pv": [],
+   "depth": 4,
+   "nodes": 12000,
+   "elapsedMs": 209.3,
+   "timedOut": true,
+   "attemptedDepth": 5
+  },
+  "b": {
+   "status": "unknown",
+   "plies": null,
+   "pv": [],
+   "depth": 6,
+   "nodes": 12000,
+   "elapsedMs": 254.2,
+   "timedOut": false,
+   "nodeLimited": true,
+   "attemptedDepth": 7
+  }
+ },
+ {
+  "id": "16",
+  "a": {
+   "status": "loss",
+   "plies": 4,
+   "pv": [
+    {
+     "from": 31,
+     "to": 15
+    },
+    {
+     "from": 14,
+     "to": 30
+    },
+    {
+     "from": 15,
+     "to": 13
+    },
+    {
+     "from": 4,
+     "to": 13
+    }
+   ],
+   "depth": 4,
+   "nodes": 673,
+   "elapsedMs": 4.1,
+   "reason": "catch"
+  },
+  "b": {
+   "status": "loss",
+   "plies": 4,
+   "pv": [
+    {
+     "from": 31,
+     "to": 15
+    },
+    {
+     "from": 14,
+     "to": 30
+    },
+    {
+     "from": 15,
+     "to": 13
+    },
+    {
+     "from": 4,
+     "to": 13
+    }
+   ],
+   "depth": 4,
+   "nodes": 48,
+   "elapsedMs": 0.8,
+   "reason": "catch"
+  }
+ },
+ {
+  "id": "17",
+  "a": {
+   "status": "loss",
+   "plies": 4,
+   "pv": [
+    {
+     "from": 59,
+     "to": 31
+    },
+    {
+     "from": 3,
+     "to": 30
+    },
+    {
+     "from": 31,
+     "to": 13
+    },
+    {
+     "from": 4,
+     "to": 13
+    }
+   ],
+   "depth": 4,
+   "nodes": 1083,
+   "elapsedMs": 7.8,
+   "reason": "catch"
+  },
+  "b": {
+   "status": "loss",
+   "plies": 4,
+   "pv": [
+    {
+     "from": 59,
+     "to": 31
+    },
+    {
+     "from": 3,
+     "to": 30
+    },
+    {
+     "from": 31,
+     "to": 13
+    },
+    {
+     "from": 4,
+     "to": 13
+    }
+   ],
+   "depth": 4,
+   "nodes": 66,
+   "elapsedMs": 1.3,
+   "reason": "catch"
+  }
+ },
+ {
+  "id": "18",
+  "a": {
+   "status": "win",
+   "plies": 5,
+   "pv": [
+    {
+     "from": 43,
+     "to": 52
+    },
+    {
+     "from": 59,
+     "to": 52
+    },
+    {
+     "from": 38,
+     "to": 46
+    },
+    {
+     "from": 52,
+     "to": 12
+    },
+    {
+     "from": 4,
+     "to": 12
+    }
+   ],
+   "depth": 5,
+   "nodes": 1883,
+   "elapsedMs": 36.3,
+   "reason": "catch"
+  },
+  "b": {
+   "status": "win",
+   "plies": 5,
+   "pv": [
+    {
+     "from": 43,
+     "to": 52
+    },
+    {
+     "from": 59,
+     "to": 52
+    },
+    {
+     "from": 38,
+     "to": 46
+    },
+    {
+     "from": 52,
+     "to": 12
+    },
+    {
+     "from": 4,
+     "to": 12
+    }
+   ],
+   "depth": 5,
+   "nodes": 282,
+   "elapsedMs": 5.5,
+   "reason": "catch"
+  }
+ },
+ {
+  "id": "19",
+  "a": {
+   "status": "unknown",
+   "plies": null,
+   "pv": [],
+   "depth": 5,
+   "nodes": 12000,
+   "elapsedMs": 511.9,
+   "timedOut": true,
+   "attemptedDepth": 6
+  },
+  "b": {
+   "status": "unknown",
+   "plies": null,
+   "pv": [],
+   "depth": 7,
+   "nodes": 12000,
+   "elapsedMs": 219.5,
+   "timedOut": false,
+   "nodeLimited": true,
+   "attemptedDepth": 8
+  }
+ },
+ {
+  "id": "20",
+  "a": {
+   "status": "unknown",
+   "plies": null,
+   "pv": [],
+   "depth": 5,
+   "nodes": 12000,
+   "elapsedMs": 440,
+   "timedOut": true,
+   "attemptedDepth": 6
+  },
+  "b": {
+   "status": "unknown",
+   "plies": null,
+   "pv": [],
+   "depth": 7,
+   "nodes": 12000,
+   "elapsedMs": 204.4,
+   "timedOut": false,
+   "nodeLimited": true,
+   "attemptedDepth": 8
+  }
+ },
+ {
+  "id": "21",
+  "a": {
+   "status": "unknown",
+   "plies": null,
+   "pv": [],
+   "depth": 5,
+   "nodes": 12000,
+   "elapsedMs": 76.8,
+   "timedOut": true,
+   "attemptedDepth": 6
+  },
+  "b": {
+   "status": "unknown",
+   "plies": null,
+   "pv": [],
+   "depth": 7,
+   "nodes": 12000,
+   "elapsedMs": 157.2,
+   "timedOut": false,
+   "nodeLimited": true,
+   "attemptedDepth": 8
+  }
+ },
+ {
+  "id": "22",
+  "a": {
+   "status": "loss",
+   "plies": 4,
+   "pv": [
+    {
+     "from": 39,
+     "to": 37
+    },
+    {
+     "from": 34,
+     "to": 40
+    },
+    {
+     "from": 37,
+     "to": 61
+    },
+    {
+     "from": 60,
+     "to": 61
+    }
+   ],
+   "depth": 4,
+   "nodes": 238,
+   "elapsedMs": 1.7,
+   "reason": "catch"
+  },
+  "b": {
+   "status": "loss",
+   "plies": 4,
+   "pv": [
+    {
+     "from": 39,
+     "to": 37
+    },
+    {
+     "from": 34,
+     "to": 40
+    },
+    {
+     "from": 37,
+     "to": 61
+    },
+    {
+     "from": 60,
+     "to": 61
+    }
+   ],
+   "depth": 4,
+   "nodes": 19,
+   "elapsedMs": 2.8,
+   "reason": "catch"
+  }
+ },
+ {
+  "id": "23",
+  "a": {
+   "status": "loss",
+   "plies": 8,
+   "pv": [
+    {
+     "from": 57,
+     "to": 43
+    },
+    {
+     "from": 51,
+     "to": 60
+    },
+    {
+     "from": 43,
+     "to": 42
+    },
+    {
+     "from": 52,
+     "to": 46
+    },
+    {
+     "from": 42,
+     "to": 58
+    },
+    {
+     "from": 61,
+     "to": 25
+    },
+    {
+     "from": 58,
+     "to": 44
+    },
+    {
+     "from": 53,
+     "to": 44
+    }
+   ],
+   "depth": 8,
+   "nodes": 4442,
+   "elapsedMs": 60.7,
+   "reason": "catch"
+  },
+  "b": {
+   "status": "loss",
+   "plies": 8,
+   "pv": [
+    {
+     "from": 57,
+     "to": 43
+    },
+    {
+     "from": 51,
+     "to": 60
+    },
+    {
+     "from": 43,
+     "to": 42
+    },
+    {
+     "from": 52,
+     "to": 46
+    },
+    {
+     "from": 42,
+     "to": 58
+    },
+    {
+     "from": 61,
+     "to": 25
+    },
+    {
+     "from": 58,
+     "to": 44
+    },
+    {
+     "from": 53,
+     "to": 44
+    }
+   ],
+   "depth": 8,
+   "nodes": 341,
+   "elapsedMs": 3.7,
+   "reason": "catch"
+  }
+ },
+ {
+  "id": "24",
+  "a": {
+   "status": "loss",
+   "plies": 2,
+   "pv": [
+    {
+     "from": 20,
+     "to": 13
+    },
+    {
+     "from": 4,
+     "to": 13
+    }
+   ],
+   "depth": 2,
+   "nodes": 15,
+   "elapsedMs": 0.1,
+   "reason": "catch"
+  },
+  "b": {
+   "status": "loss",
+   "plies": 2,
+   "pv": [
+    {
+     "from": 20,
+     "to": 13
+    },
+    {
+     "from": 4,
+     "to": 13
+    }
+   ],
+   "depth": 2,
+   "nodes": 4,
+   "elapsedMs": 0,
+   "reason": "catch"
+  }
+ }
+]

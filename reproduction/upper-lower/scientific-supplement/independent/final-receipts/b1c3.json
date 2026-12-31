@@ -1,0 +1,21 @@
+{
+  "sha256": "cf784ca56efff55d4f6ad2c6f0c0c79862de884e5df2e942b009d2b196d62e5b",
+  "N": 1418300,
+  "expandedWhite": 71564,
+  "expandedBlack": 96005,
+  "horizon": 1198408,
+  "horizonChecks": 16124,
+  "earlyBlack": {
+    "catch": 206
+  },
+  "rel": 539,
+  "ties": 539,
+  "maxTie": 8,
+  "additionalAdmissibleLandings": 1619,
+  "byMoverRemaining": {
+    "w:1": 537,
+    "w:3": 2
+  },
+  "forcedCatches": 206,
+  "seconds": 115.739
+}

@@ -1,0 +1,19 @@
+{
+  "sha256": "aef66387624b27d2a2c45a01665ef8261c7ffe504750fef8967231a5bc16a420",
+  "seq": [
+    "g2g3",
+    "b8c6",
+    "f1h3"
+  ],
+  "max": 13,
+  "n": 589,
+  "leaves": 111,
+  "depths": {
+    "9": 21,
+    "11": 36,
+    "13": 54
+  },
+  "hunts": 217,
+  "checks": 44,
+  "rawBlackStrike": 0
+}

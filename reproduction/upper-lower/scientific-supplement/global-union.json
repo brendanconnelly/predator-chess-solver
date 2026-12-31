@@ -1,0 +1,142 @@
+{
+  "a2a3": {
+    "path": "robust-a2a3-g8f6.json",
+    "black": "g8f6",
+    "won": false,
+    "nodes": 133269,
+    "seconds": 2.777
+  },
+  "a2a4": {
+    "path": "robust-a2a4-g8f6.json",
+    "black": "g8f6",
+    "won": false,
+    "nodes": 187723,
+    "seconds": 3.312
+  },
+  "b2b3": {
+    "path": "robust-b2b3-g8f6.json",
+    "black": "g8f6",
+    "won": false,
+    "nodes": 193369,
+    "seconds": 3.603
+  },
+  "b2b4": {
+    "path": "robust-b2b4-g8f6.json",
+    "black": "g8f6",
+    "won": false,
+    "nodes": 103489,
+    "seconds": 1.867
+  },
+  "c2c3": {
+    "path": "robust-c2c3-g8f6.json",
+    "black": "g8f6",
+    "won": false,
+    "nodes": 137482,
+    "seconds": 2.544
+  },
+  "c2c4": {
+    "path": "robust-c2c4-g8f6.json",
+    "black": "g8f6",
+    "won": false,
+    "nodes": 148925,
+    "seconds": 2.541
+  },
+  "d2d3": {
+    "path": "robust-d2d3-g8f6.json",
+    "black": "g8f6",
+    "won": false,
+    "nodes": 188768,
+    "seconds": 2.502
+  },
+  "d2d4": {
+    "path": "robust-d2d4-g8f6.json",
+    "black": "g8f6",
+    "won": false,
+    "nodes": 99971,
+    "seconds": 2.163
+  },
+  "e2e3": {
+    "path": "robust-e2e3-g8f6.json",
+    "black": "g8f6",
+    "won": false,
+    "nodes": 286938,
+    "seconds": 5.426
+  },
+  "e2e4": {
+    "path": "robust-e2e4-g8f6.json",
+    "black": "g8f6",
+    "won": false,
+    "nodes": 240756,
+    "seconds": 4.489
+  },
+  "f2f3": {
+    "path": "robust-f2f3-g8f6.json",
+    "black": "g8f6",
+    "won": false,
+    "nodes": 79355,
+    "seconds": 1.386
+  },
+  "f2f4": {
+    "path": "robust-f2f4-g8f6.json",
+    "black": "g8f6",
+    "won": false,
+    "nodes": 139464,
+    "seconds": 2.45
+  },
+  "g2g3": {
+    "path": "robust-g2g3-g8f6.json",
+    "black": "g8f6",
+    "won": false,
+    "nodes": 186535,
+    "seconds": 3.532
+  },
+  "g2g4": {
+    "path": "robust-g2g4-g8f6.json",
+    "black": "g8f6",
+    "won": false,
+    "nodes": 152779,
+    "seconds": 2.991
+  },
+  "h2h3": {
+    "path": "robust-h2h3-g8f6.json",
+    "black": "g8f6",
+    "won": false,
+    "nodes": 131603,
+    "seconds": 2.475
+  },
+  "h2h4": {
+    "path": "robust-h2h4-g8f6.json",
+    "black": "g8f6",
+    "won": false,
+    "nodes": 188647,
+    "seconds": 3.286
+  },
+  "b1c3": {
+    "path": "robust-nine.json",
+    "black": "g8f6",
+    "won": false,
+    "nodes": 219686,
+    "seconds": 3.91
+  },
+  "b1a3": {
+    "path": "robust-b1a3-g8f6.json",
+    "black": "g8f6",
+    "won": false,
+    "nodes": 167607,
+    "seconds": 3.171
+  },
+  "g1h3": {
+    "path": "robust-g1h3-g8f6.json",
+    "black": "g8f6",
+    "won": false,
+    "nodes": 161596,
+    "seconds": 3.563
+  },
+  "g1f3": {
+    "path": "robust-g1f3-b8c6.json",
+    "black": "b8c6",
+    "won": false,
+    "nodes": 140916,
+    "seconds": 2.552
+  }
+}

@@ -1,0 +1,56 @@
+--- base/proof.js	2026-12-30 21:20:14.956363549 -0800
++++ candidate/proof.js	2026-12-30 21:21:12.699764402 -0800
+@@ -19,6 +19,21 @@
+  let nodes=0,completed=0, attempted=0, nodeLimited=false;
+  const cap=Number.isFinite(options.maxNodes)?Math.max(0,Math.floor(options.maxNodes)):Infinity;
+  const caches={w:new Map(),b:new Map()},maxMemo=180000;
++ // Bounded proof cutoff history, separated by side and OR/AND role.
++ // All data is local to a single call. These hints solely order legal moves.
++ const stats=Array.from({length:4},()=>new Int32Array(4096));
++ const killers=Array.from({length:4},()=>Array.from({length:65},()=>[-1,-1]));
++ const moveId=m=>m.from*64+m.to;
++ function cutoff(bucket,d,m){
++  const id=moveId(m),k=killers[bucket][d],h=stats[bucket];
++  if(k[0]!==id){k[1]=k[0];k[0]=id;}
++  const bonus=Math.min(128,d*d*2);
++  h[id]+=bonus-Math.trunc(Math.abs(h[id])*bonus/1024);
++ }
++ function miss(bucket,d,m){
++  const id=moveId(m),h=stats[bucket],bonus=Math.min(32,d*d);
++  h[id]+=-bonus-Math.trunc(h[id]*bonus/1024);
++ }
+  const result=(status,proof=null,depth=completed,extra={})=>({
+   status,plies:proof?proof.plies:null,pv:proof?proof.pv:[],depth,nodes,elapsedMs:Math.round((now()-start)*10)/10,
+   ...(proof&&proof.reason?{reason:proof.reason}:{}),...extra
+@@ -54,6 +69,7 @@
+   if(end)return end.winner===attacker?proven(tab,k,entry,{plies:0,pv:[],reason:end.reason}):fail(tab,k,entry,d);
+   if(d===0)return fail(tab,k,entry,0);
+   const existential=s.turn===attacker;
++  const bucket=(s.turn==='w'?0:2)+(existential?0:1);
+   const b=s.board,c=s.turn,enemy=opposite(c),ki=b.indexOf(piece(c,'k')),xi=b.indexOf(piece(enemy,'x'));
+   // The king catch is the only legal move; a legal hunt when the mover is
+   // already on eleven wins at once. Both sides' perspectives are handled.
+@@ -86,6 +102,11 @@
+     if(mk==='x')n+=4*distance(m.to,ek);else if(ownX>=0)n+=4*distance(ownX,ek);
+     if(xi>=0&&distance(newK,xi)===1)n+=70;
+     if(xi>=0&&'pnb'.includes(mk)&&distance(newK,m.to)===1){const dr=Math.abs((m.to>>3)-(xi>>3)),df=Math.abs((m.to&7)-(xi&7));if(!dr||!df||dr===df)n+=90;}
++    const id=moveId(m),recent=killers[bucket][d];
++    // Tactical geometry remains primary. Historical refutations supplement
++    // it, but can never skip an unsearched reply.
++    n+=stats[bucket][id]/8;
++    if(id===recent[0])n+=24;else if(id===recent[1])n+=12;
+     return n;
+    };
+    ordered=legal.map(m=>({m,v:score(m)})).sort((a,b)=>b.v-a.v).map(a=>a.m);
+@@ -93,8 +114,9 @@
+   let longest=null;
+   for(const m of ordered){
+    const child=R.applyMove(s,m),p=search(child,attacker,d-1);
+-   if(existential&&p){entry.hint=m;return proven(tab,k,entry,{plies:p.plies+1,pv:[m,...p.pv],reason:p.reason});}
+-   if(!existential&&!p){entry.hint=m;return fail(tab,k,entry,d);}
++   if(existential&&p){cutoff(bucket,d,m);entry.hint=m;return proven(tab,k,entry,{plies:p.plies+1,pv:[m,...p.pv],reason:p.reason});}
++   if(!existential&&!p){cutoff(bucket,d,m);entry.hint=m;return fail(tab,k,entry,d);}
++   miss(bucket,d,m);
+    if(!existential&&(!longest||longest.plies<p.plies+1))longest={plies:p.plies+1,pv:[m,...p.pv],reason:p.reason};
+   }
+   if(!existential&&longest)return proven(tab,k,entry,longest);

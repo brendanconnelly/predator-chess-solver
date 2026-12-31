@@ -1,0 +1,458 @@
+[
+ {
+  "id": "01",
+  "a": {
+   "depth": 3,
+   "ms": 620,
+   "nodes": 4096,
+   "uci": "b4c3",
+   "score": 428,
+   "source": "search"
+  },
+  "b": {
+   "depth": 3,
+   "ms": 280,
+   "nodes": 4096,
+   "uci": "b4c3",
+   "score": 428,
+   "source": "search"
+  }
+ },
+ {
+  "id": "02",
+  "a": {
+   "depth": 4,
+   "ms": 162,
+   "nodes": 4096,
+   "uci": "d1h5",
+   "score": -99992,
+   "source": "search"
+  },
+  "b": {
+   "depth": 4,
+   "ms": 111,
+   "nodes": 4096,
+   "uci": "d1h5",
+   "score": -99992,
+   "source": "search"
+  }
+ },
+ {
+  "id": "03",
+  "a": {
+   "depth": 1,
+   "ms": 0,
+   "nodes": 2,
+   "uci": "d8d2",
+   "score": -99998,
+   "source": "verified tactical losses"
+  },
+  "b": {
+   "depth": 1,
+   "ms": 0,
+   "nodes": 2,
+   "uci": "d8d2",
+   "score": -99998,
+   "source": "verified tactical losses"
+  }
+ },
+ {
+  "id": "04",
+  "a": {
+   "depth": 1,
+   "ms": 5,
+   "nodes": 13,
+   "uci": "h3h4",
+   "score": 99995,
+   "source": "verified tactical leash"
+  },
+  "b": {
+   "depth": 1,
+   "ms": 1,
+   "nodes": 13,
+   "uci": "h3h4",
+   "score": 99995,
+   "source": "verified tactical leash"
+  }
+ },
+ {
+  "id": "05",
+  "a": {
+   "depth": 1,
+   "ms": 1,
+   "nodes": 3,
+   "uci": "f3f4",
+   "score": 99997,
+   "source": "verified tactical leash"
+  },
+  "b": {
+   "depth": 1,
+   "ms": 1,
+   "nodes": 3,
+   "uci": "f3f4",
+   "score": 99997,
+   "source": "verified tactical leash"
+  }
+ },
+ {
+  "id": "06",
+  "a": {
+   "depth": 3,
+   "ms": 122,
+   "nodes": 4096,
+   "uci": "g4g5",
+   "score": 29,
+   "source": "search"
+  },
+  "b": {
+   "depth": 3,
+   "ms": 159,
+   "nodes": 4096,
+   "uci": "g4g5",
+   "score": 29,
+   "source": "search"
+  }
+ },
+ {
+  "id": "07",
+  "a": {
+   "depth": 3,
+   "ms": 88,
+   "nodes": 4096,
+   "uci": "d5b3",
+   "score": 97,
+   "source": "search"
+  },
+  "b": {
+   "depth": 3,
+   "ms": 67,
+   "nodes": 4096,
+   "uci": "d5b3",
+   "score": 97,
+   "source": "search"
+  }
+ },
+ {
+  "id": "08",
+  "a": {
+   "depth": 3,
+   "ms": 87,
+   "nodes": 4096,
+   "uci": "f5e4",
+   "score": 71,
+   "source": "search"
+  },
+  "b": {
+   "depth": 3,
+   "ms": 104,
+   "nodes": 4096,
+   "uci": "f5e4",
+   "score": 71,
+   "source": "search"
+  }
+ },
+ {
+  "id": "09",
+  "a": {
+   "depth": 3,
+   "ms": 105,
+   "nodes": 4096,
+   "uci": "g2g5",
+   "score": -99994,
+   "source": "search"
+  },
+  "b": {
+   "depth": 5,
+   "ms": 32,
+   "nodes": 4096,
+   "uci": "g2g5",
+   "score": -99994,
+   "source": "search"
+  }
+ },
+ {
+  "id": "10",
+  "a": {
+   "depth": 2,
+   "ms": 81,
+   "nodes": 4096,
+   "uci": "c2c4",
+   "score": -41,
+   "source": "search"
+  },
+  "b": {
+   "depth": 2,
+   "ms": 102,
+   "nodes": 4096,
+   "uci": "c2c4",
+   "score": -41,
+   "source": "search"
+  }
+ },
+ {
+  "id": "11",
+  "a": {
+   "depth": 3,
+   "ms": 100,
+   "nodes": 4096,
+   "uci": "d2d3",
+   "score": 29,
+   "source": "search"
+  },
+  "b": {
+   "depth": 3,
+   "ms": 111,
+   "nodes": 4096,
+   "uci": "d2d3",
+   "score": 29,
+   "source": "search"
+  }
+ },
+ {
+  "id": "12",
+  "a": {
+   "depth": 1,
+   "ms": 0,
+   "nodes": 15,
+   "uci": "a7c7",
+   "score": -99996,
+   "source": "verified tactical losses"
+  },
+  "b": {
+   "depth": 1,
+   "ms": 0,
+   "nodes": 15,
+   "uci": "a7c7",
+   "score": -99996,
+   "source": "verified tactical losses"
+  }
+ },
+ {
+  "id": "13",
+  "a": {
+   "depth": 1,
+   "ms": 0,
+   "nodes": 2,
+   "uci": "c8a6",
+   "score": 99997,
+   "source": "verified tactical leash"
+  },
+  "b": {
+   "depth": 1,
+   "ms": 0,
+   "nodes": 2,
+   "uci": "c8a6",
+   "score": 99997,
+   "source": "verified tactical leash"
+  }
+ },
+ {
+  "id": "14",
+  "a": {
+   "depth": 1,
+   "ms": 0,
+   "nodes": 44,
+   "uci": "e4d5",
+   "score": 99995,
+   "source": "verified tactical leash"
+  },
+  "b": {
+   "depth": 1,
+   "ms": 0,
+   "nodes": 44,
+   "uci": "e4d5",
+   "score": 99995,
+   "source": "verified tactical leash"
+  }
+ },
+ {
+  "id": "15",
+  "a": {
+   "depth": 4,
+   "ms": 85,
+   "nodes": 4096,
+   "uci": "c6d4",
+   "score": 99993,
+   "source": "search"
+  },
+  "b": {
+   "depth": 4,
+   "ms": 63,
+   "nodes": 4096,
+   "uci": "c6d4",
+   "score": 99993,
+   "source": "search"
+  }
+ },
+ {
+  "id": "16",
+  "a": {
+   "depth": 1,
+   "ms": 0,
+   "nodes": 17,
+   "uci": "h5h7",
+   "score": -99996,
+   "source": "verified tactical losses"
+  },
+  "b": {
+   "depth": 1,
+   "ms": 0,
+   "nodes": 17,
+   "uci": "h5h7",
+   "score": -99996,
+   "source": "verified tactical losses"
+  }
+ },
+ {
+  "id": "17",
+  "a": {
+   "depth": 1,
+   "ms": 0,
+   "nodes": 4,
+   "uci": "d1h5",
+   "score": -99996,
+   "source": "verified tactical losses"
+  },
+  "b": {
+   "depth": 1,
+   "ms": 0,
+   "nodes": 4,
+   "uci": "d1h5",
+   "score": -99996,
+   "source": "verified tactical losses"
+  }
+ },
+ {
+  "id": "18",
+  "a": {
+   "depth": 1,
+   "ms": 0,
+   "nodes": 27,
+   "uci": "d3e2",
+   "score": 99995,
+   "source": "verified tactical leash"
+  },
+  "b": {
+   "depth": 1,
+   "ms": 0,
+   "nodes": 27,
+   "uci": "d3e2",
+   "score": 99995,
+   "source": "verified tactical leash"
+  }
+ },
+ {
+  "id": "19",
+  "a": {
+   "depth": 4,
+   "ms": 80,
+   "nodes": 4096,
+   "uci": "c8b7",
+   "score": 105,
+   "source": "search"
+  },
+  "b": {
+   "depth": 4,
+   "ms": 59,
+   "nodes": 4096,
+   "uci": "c8b7",
+   "score": 105,
+   "source": "search"
+  }
+ },
+ {
+  "id": "20",
+  "a": {
+   "depth": 4,
+   "ms": 68,
+   "nodes": 4096,
+   "uci": "a6b5",
+   "score": 333,
+   "source": "search"
+  },
+  "b": {
+   "depth": 4,
+   "ms": 57,
+   "nodes": 4096,
+   "uci": "a6b5",
+   "score": 333,
+   "source": "search"
+  }
+ },
+ {
+  "id": "21",
+  "a": {
+   "depth": 3,
+   "ms": 64,
+   "nodes": 4096,
+   "uci": "a4a3",
+   "score": 233,
+   "source": "search"
+  },
+  "b": {
+   "depth": 3,
+   "ms": 65,
+   "nodes": 4096,
+   "uci": "a4a3",
+   "score": 233,
+   "source": "search"
+  }
+ },
+ {
+  "id": "22",
+  "a": {
+   "depth": 1,
+   "ms": 0,
+   "nodes": 4,
+   "uci": "h4f4",
+   "score": -99996,
+   "source": "verified tactical losses"
+  },
+  "b": {
+   "depth": 1,
+   "ms": 0,
+   "nodes": 4,
+   "uci": "h4f4",
+   "score": -99996,
+   "source": "verified tactical losses"
+  }
+ },
+ {
+  "id": "23",
+  "a": {
+   "depth": 6,
+   "ms": 40,
+   "nodes": 4096,
+   "uci": "b1d3",
+   "score": -99992,
+   "source": "search"
+  },
+  "b": {
+   "depth": 9,
+   "ms": 26,
+   "nodes": 4096,
+   "uci": "b1d3",
+   "score": -99992,
+   "source": "search"
+  }
+ },
+ {
+  "id": "24",
+  "a": {
+   "depth": 1,
+   "ms": 0,
+   "nodes": 5,
+   "uci": "e6f7",
+   "score": -99998,
+   "source": "verified tactical losses"
+  },
+  "b": {
+   "depth": 1,
+   "ms": 0,
+   "nodes": 5,
+   "uci": "e6f7",
+   "score": -99998,
+   "source": "verified tactical losses"
+  }
+ }
+]

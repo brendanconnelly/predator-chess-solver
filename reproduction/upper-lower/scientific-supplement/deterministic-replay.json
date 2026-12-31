@@ -1,0 +1,87 @@
+{
+  "all20": true,
+  "whiteCannotWinThroughPly": 11,
+  "nodes": 3288743,
+  "profiles": {
+    "a2a3": {
+      "black": "g8f6",
+      "replayed": 133269
+    },
+    "a2a4": {
+      "black": "g8f6",
+      "replayed": 187723
+    },
+    "b2b3": {
+      "black": "g8f6",
+      "replayed": 193369
+    },
+    "b2b4": {
+      "black": "g8f6",
+      "replayed": 103489
+    },
+    "c2c3": {
+      "black": "g8f6",
+      "replayed": 137482
+    },
+    "c2c4": {
+      "black": "g8f6",
+      "replayed": 148933
+    },
+    "d2d3": {
+      "black": "g8f6",
+      "replayed": 188712
+    },
+    "d2d4": {
+      "black": "g8f6",
+      "replayed": 99927
+    },
+    "e2e3": {
+      "black": "g8f6",
+      "replayed": 286938
+    },
+    "e2e4": {
+      "black": "g8f6",
+      "replayed": 240756
+    },
+    "f2f3": {
+      "black": "g8f6",
+      "replayed": 79355
+    },
+    "f2f4": {
+      "black": "g8f6",
+      "replayed": 139464
+    },
+    "g2g3": {
+      "black": "g8f6",
+      "replayed": 186535
+    },
+    "g2g4": {
+      "black": "g8f6",
+      "replayed": 152779
+    },
+    "h2h3": {
+      "black": "g8f6",
+      "replayed": 131603
+    },
+    "h2h4": {
+      "black": "g8f6",
+      "replayed": 188647
+    },
+    "b1c3": {
+      "black": "g8f6",
+      "replayed": 219662
+    },
+    "b1a3": {
+      "black": "g8f6",
+      "replayed": 167583
+    },
+    "g1h3": {
+      "black": "g8f6",
+      "replayed": 161598
+    },
+    "g1f3": {
+      "black": "b8c6",
+      "replayed": 140919
+    }
+  }
+}

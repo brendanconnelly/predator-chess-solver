@@ -1,0 +1,14 @@
+# Predator Chess: a private lower-bound certificate for the normal start
+
+**Question.** Can White force a win by ply 11 (White's sixth turn) on the normal starting board? **No under the precise rules below.** Regardless of White's first move, Black can survive through that turn. After 1.Nf3 answer 1...Nc6. After all 19 other first moves answer 1...Nf6. The certificate supplies Black's subsequent choices. This is not a principal variation or a self-play benchmark.
+
+The separately published 1.Nc3 certificate wins by ply 13. Since White can only win on a White move (including checkmate when the next Black turn starts), these upper and lower bounds imply that the minimax number of plies required for a White win from the normal start is **exactly 13**. This does not mean all games last that long, all White openings win, or every legal position is solved.
+
+## Conditions and audit
+Use the release's standard start, compulsory king catch overriding normal king safety, legal compulsory predator hunts, queen promotion, victory by catch/feast or ordinary checkmate, stalemate not a White win. This is a finite-horizon result. Additional repetition draws are never needed by the certificate. For relocation we overpowered White: all king-safe nearest landing squares under *any* of Manhattan, squared Euclidean or Chebyshev distance, and the choice may vary from move to move. The strategy never needs a Black nonking strike at any internal node or as a final check evasion. A Black turn with no allowed defense is never assumed survivable at an internal node. Horizon detection checks every White option for immediate terminal win or ordinary mate. Stalemate at the horizon, unlike mate, is not a White win.
+
+The less ambiguous formulation for general audiences is ‘exactly 13 plies for the normal start under the specified rules’, not ‘White always wins Predator Chess’. Upper certificate: the accompanying upper-lower/scientific-supplement/upper directory. For referee/reviewer use, carry the separately published upper certificate as well.
+
+The checker and search share implementation with the release rules; their agreement is *not* full rules-independent verification of every start. Independent tests, where demonstrated, should be reported separately. Inputs and outputs use UCI-like coordinate moves; Black's first reply varies only for g1f3. See global-union.json for per-opening evidence.
+
+Dense archive: run “node verify-dense.cjs” from its extracted folder (Node 18+, no third-party packages or network). It enumerates all 20 first moves and all legal White continuations, applying supplied defenses without a search for alternatives. Black's internal moves are checked for legality, including priority and king safety. It checks that no White win is reached. The compact archive was an earlier separate artifact and is not required for this distribution. No literature priority or publication claimed.

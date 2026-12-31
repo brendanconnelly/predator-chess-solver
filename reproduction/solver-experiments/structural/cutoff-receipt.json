@@ -1,0 +1,106 @@
+[
+ [
+  "zero time",
+  {
+   "status": "unknown",
+   "plies": null,
+   "pv": [],
+   "depth": 0,
+   "nodes": 0,
+   "elapsedMs": 1.4,
+   "timedOut": true,
+   "nodeLimited": false,
+   "attemptedDepth": 1
+  }
+ ],
+ [
+  "empty horizon",
+  {
+   "status": "unknown",
+   "plies": null,
+   "pv": [],
+   "depth": 0,
+   "nodes": 0,
+   "elapsedMs": 0.2,
+   "timedOut": false
+  }
+ ],
+ [
+  "zero nodes",
+  {
+   "status": "unknown",
+   "plies": null,
+   "pv": [],
+   "depth": 0,
+   "nodes": 0,
+   "elapsedMs": 0.4,
+   "timedOut": false,
+   "nodeLimited": true,
+   "attemptedDepth": 1
+  }
+ ],
+ [
+  "interrupted iteration",
+  {
+   "status": "unknown",
+   "plies": null,
+   "pv": [],
+   "depth": 2,
+   "nodes": 3,
+   "elapsedMs": 1.1,
+   "timedOut": false,
+   "nodeLimited": true,
+   "attemptedDepth": 3
+  }
+ ],
+ [
+  "exact before budget",
+  {
+   "status": "win",
+   "plies": 3,
+   "pv": [
+    {
+     "from": 16,
+     "to": 8
+    },
+    {
+     "from": 0,
+     "to": 9
+    },
+    {
+     "from": 8,
+     "to": 9
+    }
+   ],
+   "depth": 0,
+   "nodes": 0,
+   "elapsedMs": 0.5,
+   "exactEndgame": true,
+   "model": "K+predator vs K+predator; infinite play is a draw",
+   "reason": "four-piece tablebase"
+  }
+ ],
+ [
+  "exact before budget",
+  {
+   "status": "loss",
+   "plies": 2,
+   "pv": [
+    {
+     "from": 0,
+     "to": 9
+    },
+    {
+     "from": 8,
+     "to": 9
+    }
+   ],
+   "depth": 0,
+   "nodes": 0,
+   "elapsedMs": 0.2,
+   "exactEndgame": true,
+   "model": "K+predator vs K+predator; infinite play is a draw",
+   "reason": "four-piece tablebase"
+  }
+ ]
+]

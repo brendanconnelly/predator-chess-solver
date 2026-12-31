@@ -1,0 +1,52 @@
+{
+  "hash": "9b098ce3ba2f7b11ccebbb632ad799ce488bb9b3d30addb2bd9b98124b108162",
+  "depth": 9,
+  "nodes": 891327,
+  "expandedW": 46405,
+  "expandedB": 61834,
+  "ends": 750313,
+  "shortWhiteNoMove": 1,
+  "shortBlackNoMove": 0,
+  "checkLeaves": 4753,
+  "strikes": 315,
+  "multi": 315,
+  "maxTie": 8,
+  "prof": {
+    "w-1": 307,
+    "w-3": 6,
+    "b-2": 2
+  },
+  "examples": [
+    [
+      "1 r1bxkb1r/pppppppp/2N5/4n3/8/P1n5/1P1PPPPP/RNBXKB1R w KQkq - 0 6",
+      "c6d8",
+      6
+    ],
+    [
+      "1 r1bxkb1r/pppppppp/4N3/4n3/8/P1n5/1P1PPPPP/RNBXKB1R w KQkq - 0 6",
+      "e6d8",
+      6
+    ],
+    [
+      "1 r1bxkb1r/pppppppp/2N5/8/8/P1n5/1P1PPPPP/RNBXKB1R w KQkq - 0 6",
+      "c6d8",
+      6
+    ],
+    [
+      "1 r1bxkb1r/pppppNpp/8/8/8/P1n5/1P1PPPPP/RNBXKB1R w KQkq - 0 6",
+      "f7d8",
+      7
+    ],
+    [
+      "1 r1bxkb1r/pppppNpp/8/4n3/8/P1n5/1P1PPPPP/RNBXKB1R w KQkq - 0 6",
+      "f7d8",
+      7
+    ],
+    [
+      "1 r1bxkb1r/pppppppp/2N5/4n3/8/P3n3/1PPP1PPP/RNBXKB1R w KQkq - 0 6",
+      "c6d8",
+      6
+    ]
+  ],
+  "seconds": 88.71
+}

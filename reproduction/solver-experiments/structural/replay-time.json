@@ -1,0 +1,322 @@
+[
+ {
+  "id": "fresh-2",
+  "status": "win",
+  "plies": 3,
+  "nodes": 4,
+  "edges": 3,
+  "defenses": 1,
+  "leaves": 1,
+  "maxD": 3
+ },
+ {
+  "id": "fresh-3",
+  "status": "win",
+  "plies": 5,
+  "nodes": 6,
+  "edges": 5,
+  "defenses": 2,
+  "leaves": 1,
+  "maxD": 5
+ },
+ {
+  "id": "fresh-4",
+  "status": "win",
+  "plies": 3,
+  "nodes": 4,
+  "edges": 3,
+  "defenses": 1,
+  "leaves": 1,
+  "maxD": 3
+ },
+ {
+  "id": "fresh-7",
+  "status": "win",
+  "plies": 5,
+  "nodes": 6,
+  "edges": 5,
+  "defenses": 2,
+  "leaves": 1,
+  "maxD": 5
+ },
+ {
+  "id": "fresh-8",
+  "status": "win",
+  "plies": 5,
+  "nodes": 6,
+  "edges": 5,
+  "defenses": 2,
+  "leaves": 1,
+  "maxD": 5
+ },
+ {
+  "id": "fresh-9",
+  "status": "win",
+  "plies": 5,
+  "nodes": 8,
+  "edges": 7,
+  "defenses": 3,
+  "leaves": 2,
+  "maxD": 5
+ },
+ {
+  "id": "fresh-11",
+  "status": "loss",
+  "plies": 4,
+  "nodes": 7,
+  "edges": 6,
+  "defenses": 3,
+  "leaves": 2,
+  "maxD": 4
+ },
+ {
+  "id": "fresh-14",
+  "status": "win",
+  "plies": 3,
+  "nodes": 4,
+  "edges": 3,
+  "defenses": 1,
+  "leaves": 1,
+  "maxD": 3
+ },
+ {
+  "id": "fresh-16",
+  "status": "loss",
+  "plies": 6,
+  "nodes": 7,
+  "edges": 6,
+  "defenses": 3,
+  "leaves": 1,
+  "maxD": 6
+ },
+ {
+  "id": "fresh-18",
+  "status": "win",
+  "plies": 7,
+  "nodes": 18,
+  "edges": 18,
+  "defenses": 9,
+  "leaves": 4,
+  "maxD": 7
+ },
+ {
+  "id": "fresh-21",
+  "status": "win",
+  "plies": 3,
+  "nodes": 4,
+  "edges": 3,
+  "defenses": 1,
+  "leaves": 1,
+  "maxD": 3
+ },
+ {
+  "id": "fresh-23",
+  "status": "loss",
+  "plies": 4,
+  "nodes": 9,
+  "edges": 8,
+  "defenses": 4,
+  "leaves": 2,
+  "maxD": 4
+ },
+ {
+  "id": "fresh-24",
+  "status": "win",
+  "plies": 5,
+  "nodes": 10,
+  "edges": 9,
+  "defenses": 4,
+  "leaves": 3,
+  "maxD": 5
+ },
+ {
+  "id": "fresh-26",
+  "status": "loss",
+  "plies": 4,
+  "nodes": 7,
+  "edges": 6,
+  "defenses": 3,
+  "leaves": 2,
+  "maxD": 4
+ },
+ {
+  "id": "fresh-27",
+  "status": "win",
+  "plies": 3,
+  "nodes": 4,
+  "edges": 3,
+  "defenses": 1,
+  "leaves": 1,
+  "maxD": 3
+ },
+ {
+  "id": "fresh-29",
+  "status": "loss",
+  "plies": 8,
+  "nodes": 29,
+  "edges": 28,
+  "defenses": 14,
+  "leaves": 8,
+  "maxD": 8
+ },
+ {
+  "id": "fresh-30",
+  "status": "win",
+  "plies": 3,
+  "nodes": 4,
+  "edges": 3,
+  "defenses": 1,
+  "leaves": 1,
+  "maxD": 3
+ },
+ {
+  "id": "fresh-34",
+  "status": "win",
+  "plies": 5,
+  "nodes": 8,
+  "edges": 7,
+  "defenses": 3,
+  "leaves": 2,
+  "maxD": 5
+ },
+ {
+  "id": "fresh-35",
+  "status": "loss",
+  "plies": 8,
+  "nodes": 77,
+  "edges": 78,
+  "defenses": 40,
+  "leaves": 24,
+  "maxD": 8
+ },
+ {
+  "id": "fresh-36",
+  "status": "win",
+  "plies": 7,
+  "nodes": 20,
+  "edges": 19,
+  "defenses": 9,
+  "leaves": 6,
+  "maxD": 7
+ },
+ {
+  "id": "fresh-37",
+  "status": "loss",
+  "plies": 6,
+  "nodes": 29,
+  "edges": 28,
+  "defenses": 14,
+  "leaves": 6,
+  "maxD": 6
+ },
+ {
+  "id": "fresh-38",
+  "status": "loss",
+  "plies": 6,
+  "nodes": 41,
+  "edges": 40,
+  "defenses": 20,
+  "leaves": 12,
+  "maxD": 6
+ },
+ {
+  "id": "fresh-45",
+  "status": "win",
+  "plies": 5,
+  "nodes": 6,
+  "edges": 5,
+  "defenses": 2,
+  "leaves": 1,
+  "maxD": 5
+ },
+ {
+  "id": "fresh-46",
+  "status": "win",
+  "plies": 3,
+  "nodes": 4,
+  "edges": 3,
+  "defenses": 1,
+  "leaves": 1,
+  "maxD": 3
+ },
+ {
+  "id": "fresh-48",
+  "status": "win",
+  "plies": 5,
+  "nodes": 6,
+  "edges": 5,
+  "defenses": 2,
+  "leaves": 1,
+  "maxD": 5
+ },
+ {
+  "id": "fresh-49",
+  "status": "win",
+  "plies": 5,
+  "nodes": 6,
+  "edges": 5,
+  "defenses": 2,
+  "leaves": 1,
+  "maxD": 5
+ },
+ {
+  "id": "fresh-52",
+  "status": "win",
+  "plies": 3,
+  "nodes": 4,
+  "edges": 3,
+  "defenses": 1,
+  "leaves": 1,
+  "maxD": 3
+ },
+ {
+  "id": "fresh-55",
+  "status": "loss",
+  "plies": 6,
+  "nodes": 9,
+  "edges": 8,
+  "defenses": 4,
+  "leaves": 2,
+  "maxD": 6
+ },
+ {
+  "id": "fresh-56",
+  "status": "win",
+  "plies": 5,
+  "nodes": 8,
+  "edges": 7,
+  "defenses": 3,
+  "leaves": 2,
+  "maxD": 5
+ },
+ {
+  "id": "fresh-57",
+  "status": "loss",
+  "plies": 8,
+  "nodes": 53,
+  "edges": 52,
+  "defenses": 26,
+  "leaves": 13,
+  "maxD": 8
+ },
+ {
+  "id": "fresh-58",
+  "status": "win",
+  "plies": 5,
+  "nodes": 14,
+  "edges": 13,
+  "defenses": 6,
+  "leaves": 4,
+  "maxD": 5
+ },
+ {
+  "id": "fresh-59",
+  "status": "win",
+  "plies": 1,
+  "nodes": 2,
+  "edges": 1,
+  "defenses": 0,
+  "leaves": 1,
+  "maxD": 1
+ }
+]
